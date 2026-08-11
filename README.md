@@ -24,9 +24,10 @@
     <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" height="45"/></td>
     <td><img src="https://www.vectorlogo.zone/logos/numpy/numpy-icon.svg" width="45" height="45"/></td>
     <td><img src="https://pandas.pydata.org/static/img/pandas_mark.svg" width="45" height="45"/></td>
-    <td><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" width="45" height="45"/></td>
     <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="45" height="45"/></td>
     <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="45" height="45"/></td>
+    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="45" height="45"/></td>
+    
   </tr>
 </table>
 
