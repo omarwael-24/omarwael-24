@@ -48,4 +48,4 @@
 
 - GitHub: [omarwael-24](https://github.com/omarwael-24)
 - LinkedIn: [omar-elmaru-0ba74737b](https://www.linkedin.com/in/omar-elmaru-0ba74737b)
-
+- Practice: [NeetCode](https://neetcode.io/) · [Solutions Archive](https://github.com/omarwael-24/neetcode-submissions)
