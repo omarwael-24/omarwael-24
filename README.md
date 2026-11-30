@@ -36,6 +36,16 @@
 
 <hr style="background-color: #2196F3; height: 2px; border: none; width: 80%;" />
 
+<h2>📊 Problem Solving & Algorithmic Consistency</h2>
+
+<p align="center">
+  <a href="https://github.com/omarwael-24/neetcode-submissions">
+    <img src="https://leetcard.jacoblin.cool/omarwael-24?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Stats" />
+  </a>
+</p>
+
+<hr style="background-color: #2196F3; height: 2px; border: none; width: 80%;" />
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/Anis-Haj-Ali/Anis-Haj-Ali/main/assets/tanjiro-hinokami-kagura.gif" width="500" />
 </p>
