@@ -36,7 +36,7 @@
 
 <hr style="background-color: #2196F3; height: 2px; border: none; width: 80%;" />
 
-<h2>📊 Problem Solving & Algorithmic Consistency</h2>
+<h2>Problem Solving & Algorithmic Consistency</h2>
 
 <p align="center">
   <a href="https://github.com/omarwael-24/neetcode-submissions">
